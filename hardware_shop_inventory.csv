@@ -1,0 +1,53 @@
+product_id,category,product_name,selling_price,current_stock,minimum_stock,target_stock
+1,Pipes,Round Pipe – ½ inch × 8 ft,120,23,20,30
+2,Pipes,Round Pipe – ½ inch × 10 ft,150,18,20,25
+3,Pipes,Round Pipe – ½ inch × 12 ft,180,16,15,20
+4,Pipes,Round Pipe – 1 inch × 8 ft,200,21,20,30
+5,Pipes,Round Pipe – 1 inch × 10 ft,250,22,20,25
+6,Pipes,Round Pipe – 1 inch × 12 ft,300,18,15,20
+7,Pipes,Oval Pipe – 1 inch × 8 ft,240,19,15,20
+8,Pipes,Oval Pipe – 1 inch × 10 ft,300,18,10,15
+9,Pipes,Oval Pipe – 1 inch × 12 ft,360,5,5,10
+10,Auto Hinges,Auto Hinge With Clip – 0°,60,230,150,300
+11,Auto Hinges,Auto Hinge With Clip – 8°,60,280,150,300
+12,Auto Hinges,Auto Hinge With Clip – 16°,65,80,75,150
+13,Auto Hinges,Auto Hinge Without Clip – 0°,70,180,150,300
+14,Auto Hinges,Auto Hinge Without Clip – 8°,70,130,150,300
+15,Auto Hinges,Auto Hinge Without Clip – 16°,75,60,75,150
+16,Adhesives,Fevicol – 1 kg pouch,240,100,75,150
+17,Adhesives,Probond – 1 kg pouch,450,80,50,100
+18,Adhesives,Felcofix Pro – 1 kg pouch,160,120,75,150
+19,Adhesives,Ombound – 1 kg pouch,140,150,75,150
+20,Tapes & Chemicals,Abro Tape – 40 m,200,40,25,50
+21,Tapes & Chemicals,Heatx – 200 ml,150,5,15,30
+22,Tapes & Chemicals,Heatx – 500 ml,290,20,30,60
+23,Tapes & Chemicals,Heatx – 1 litre,550,20,25,50
+24,Tapes & Chemicals,3M Spray – 300 ml,550,15,5,25
+25,Tapes & Chemicals,Thinner – 5 litres,600,10,5,20
+26,Tools,Screwdriver,120,50,20,50
+27,Tools,Hammer,150,40,20,50
+28,Tools,Hammer Bit – 5 mm,60,10,15,25
+29,Tools,Hammer Bit – 8 mm,80,5,10,20
+30,Tools,Hammer Bit – 10 mm,100,9,5,15
+31,Tools,Normal Bit – 5 mm,90,19,15,25
+32,Tools,Normal Bit – 8 mm,240,12,10,20
+33,Tools,Normal Bit – 10 mm,300,3,5,15
+34,Furniture Hardware,Table Bracket – 14 inch,400,8,5,10
+35,Furniture Hardware,Table Bracket – 16 inch,450,7,5,10
+36,Furniture Hardware,Table Bracket – 18 inch,500,5,5,10
+37,Furniture Hardware,Table Bracket – 20 inch,550,8,5,10
+38,Furniture Hardware,Table Bracket – 22 inch,600,3,5,10
+39,Furniture Hardware,Table Bracket – 24 inch,650,2,5,10
+40,Furniture Hardware,Drawer Channel – 10 inch,130,15,10,20
+41,Furniture Hardware,Drawer Channel – 12 inch,156,22,20,50
+42,Furniture Hardware,Drawer Channel – 14 inch,182,23,20,50
+43,Furniture Hardware,Drawer Channel – 16 inch,208,25,20,50
+44,Furniture Hardware,Drawer Channel – 18 inch,234,30,20,50
+45,Furniture Hardware,Drawer Channel – 20 inch,260,27,20,50
+46,Furniture Hardware,Drawer Channel – 22 inch,286,40,20,50
+47,Furniture Hardware,Drawer Channel – 24 inch,312,30,20,50
+48,Measuring Tools,Measuring Tape – 3 m,50,21,10,25
+49,Measuring Tools,Measuring Tape – 5 m,80,16,10,25
+50,Abrasives,Grinder Paper – 36 No.,30,22,10,25
+51,Abrasives,Grinder Paper – 60 No.,60,15,10,25
+52,Abrasives,Grinder Paper – 120 No.,70,8,10,25
