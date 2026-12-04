@@ -1,0 +1,195 @@
+.inventory-page {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.inventory-page h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* Table container */
+.inventory-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+/* Table */
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.inventory-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.inventory-table td {
+  padding: 16px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.inventory-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.inventory-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.inventory-product-name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.inventory-price {
+  font-weight: 600;
+  color: #334155;
+}
+
+.inventory-stock {
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Empty state */
+.inventory-empty {
+  text-align: center;
+  padding: 45px 20px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .inventory-page {
+    padding: 18px;
+  }
+
+  .inventory-table th,
+  .inventory-table td {
+    padding: 12px;
+    font-size: 12px;
+  }
+}
+
+.inventory-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+/* Add Product Button */
+.add-product-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.add-product-btn:hover {
+    background: #5568d9;
+}
+
+/* Edit and Delete Buttons */
+.inventory-table td button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+/* Edit Button */
+.inventory-table td button:first-child {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.inventory-table td button:first-child:hover {
+    background: #c7d2fe;
+}
+
+/* Delete Button */
+.inventory-table td button:last-child {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.inventory-table td button:last-child:hover {
+    background: #fecaca;
+}
+
+/* Header Buttons Alignment */
+.inventory-header > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.inventory-filters {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.inventory-filters input,
+.inventory-filters select {
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #334155;
+    background: #ffffff;
+    outline: none;
+}
+
+.inventory-filters input {
+    width: 280px;
+}
+
+.inventory-filters select {
+    width: 200px;
+    cursor: pointer;
+}
+
+.inventory-filters input:focus,
+.inventory-filters select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+}
+
+@media (max-width: 600px) {
+    .inventory-filters {
+        flex-direction: column;
+    }
+
+    .inventory-filters input,
+    .inventory-filters select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
